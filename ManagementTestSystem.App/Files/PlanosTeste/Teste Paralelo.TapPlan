@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.ParallelStepCustom" Id="f6dba783-fc5d-42e6-a1d0-2ce8c54b9813">
+      <PlanTestName>Teste Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Paralelo</Type>
+      <Description>Básicos\Paralelo</Description>
+      <Variavel />
+      <StepName>Paralelo</StepName>
+      <Name Metadata="Step Name">Paralelo</Name>
+      <ChildTestSteps>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="71fd3e31-49d3-4845-ad22-6a5dfdacf5ed">
+          <PlanTestName>Teste Paralelo</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>2.1</StepOrder>
+          <Type>Loop</Type>
+          <Description>Básicos\Loop</Description>
+          <Variavel />
+          <StepName>Loop</StepName>
+          <Action>Fixed_Count</Action>
+          <TargetStep />
+          <TargetVerdict>Fail</TargetVerdict>
+          <Count>200</Count>
+          <Retry>false</Retry>
+          <ClearVerdict>false</ClearVerdict>
+          <MaxCount>
+            <Value>3</Value>
+            <IsEnabled>false</IsEnabled>
+          </MaxCount>
+          <Name Metadata="Step Name">Loop</Name>
+          <ChildTestSteps>
+            <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="5bc37a57-6a0f-4f19-a532-1fdecc52bbab">
+              <StepName>Corrente</StepName>
+              <Instrument>
+                <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+                <CustomName>CARGA_1</CustomName>
+                <Description>RIGOL TECHNOLOGIES</Description>
+                <Identifier>DL3031</Identifier>
+                <SerialNumber>DL3C270600026</SerialNumber>
+                <IpAdress>00.01.05.00.01</IpAdress>
+                <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+                <Protocol>1</Protocol>
+                <Name>CARGA_1</Name>
+              </Instrument>
+              <CommandName>Corrente</CommandName>
+              <PlanTestName>Teste Paralelo</PlanTestName>
+              <Resultado></Resultado>
+              <StepOrder>2.2</StepOrder>
+              <OrderParent type="System.Decimal">2.1</OrderParent>
+              <Type>Instrumento</Type>
+              <Description>CARGA_1\Corrente</Description>
+              <Variavel>Corrente</Variavel>
+              <Name Metadata="Step Name">Corrente</Name>
+              <ChildTestSteps />
+            </TestStep>
+          </ChildTestSteps>
+        </TestStep>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="7a22081d-093f-4010-b387-6179b7625ada">
+          <PlanTestName>Teste Paralelo</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>4.1</StepOrder>
+          <Type>Loop</Type>
+          <Description>Básicos\Loop</Description>
+          <Variavel />
+          <StepName>Loop</StepName>
+          <Action>Fixed_Count</Action>
+          <TargetStep />
+          <TargetVerdict>Fail</TargetVerdict>
+          <Count>400</Count>
+          <Retry>false</Retry>
+          <ClearVerdict>false</ClearVerdict>
+          <MaxCount>
+            <Value>3</Value>
+            <IsEnabled>false</IsEnabled>
+          </MaxCount>
+          <Name Metadata="Step Name">Loop</Name>
+          <ChildTestSteps>
+            <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="e5eaedba-59e5-4146-89c9-4a11b7332243">
+              <StepName>Tensão</StepName>
+              <Instrument>
+                <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+                <CustomName>CARGA_1</CustomName>
+                <Description>RIGOL TECHNOLOGIES</Description>
+                <Identifier>DL3031</Identifier>
+                <SerialNumber>DL3C270600026</SerialNumber>
+                <IpAdress>00.01.05.00.01</IpAdress>
+                <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+                <Protocol>1</Protocol>
+                <Name>CARGA_1</Name>
+              </Instrument>
+              <CommandName>Tensão</CommandName>
+              <PlanTestName>Teste Paralelo</PlanTestName>
+              <Resultado></Resultado>
+              <StepOrder>4.2</StepOrder>
+              <OrderParent type="System.Decimal">4.1</OrderParent>
+              <Type>Instrumento</Type>
+              <Description>CARGA_1\Tensão</Description>
+              <Variavel>Tensao</Variavel>
+              <Name Metadata="Step Name">Tensão</Name>
+              <ChildTestSteps />
+            </TestStep>
+          </ChildTestSteps>
+        </TestStep>
+      </ChildTestSteps>
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="d2b9140e-8e35-4d10-853c-a048a93993ed">
+      <StepName>Delay</StepName>
+      <DelaySecs>5</DelaySecs>
+      <PlanTestName>Teste Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>6</StepOrder>
+      <OrderParent />
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="1b8f8c4d-77af-4951-9525-1c837ea20590">
+      <StepName>Corrente</StepName>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>CARGA_1</CustomName>
+        <Description>RIGOL TECHNOLOGIES</Description>
+        <Identifier>DL3031</Identifier>
+        <SerialNumber>DL3C270600026</SerialNumber>
+        <IpAdress>00.01.05.00.01</IpAdress>
+        <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <Name>CARGA_1</Name>
+      </Instrument>
+      <CommandName>Corrente</CommandName>
+      <PlanTestName>Teste Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>7</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CARGA_1\Corrente</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Corrente</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="e9ab39a4-7b91-4b7e-81c7-cee70d6b626d">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>8</StepOrder>
+      <OrderParent />
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="71c67750-b1c5-48a4-ba62-aaf84f6101c6">
+      <StepName>Tensão</StepName>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>CARGA_1</CustomName>
+        <Description>RIGOL TECHNOLOGIES</Description>
+        <Identifier>DL3031</Identifier>
+        <SerialNumber>DL3C270600026</SerialNumber>
+        <IpAdress>00.01.05.00.01</IpAdress>
+        <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <Name>CARGA_1</Name>
+      </Instrument>
+      <CommandName>Tensão</CommandName>
+      <PlanTestName>Teste Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>9</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CARGA_1\Tensão</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Tensão</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

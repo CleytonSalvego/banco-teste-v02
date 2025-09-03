@@ -1,0 +1,549 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\OpenTAP.9.28.1\build\OpenTap.props" Condition="Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.props')" />
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3418B5B5-574D-42FD-A022-B04D3F405E50}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <LangVersion>9</LangVersion>
+    <RootNamespace>ManagementTestSystem.App</RootNamespace>
+    <AssemblyName>ManagementTestSystem.App</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>etsys-icone.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>D83547E1DC0103FB64D829307C8C94E19C6A576D</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>ManagementTestSystem.App_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Autofac, Version=8.2.1.0, Culture=neutral, PublicKeyToken=17863af14b0044da, processorArchitecture=MSIL">
+      <HintPath>..\packages\Autofac.8.2.1\lib\netstandard2.0\Autofac.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="HarfBuzzSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\HarfBuzzSharp.7.3.0.3\lib\net462\HarfBuzzSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Data.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Data.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.ButtonBar.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.ButtonBar.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.CalendarCombo.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.CalendarCombo.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.Common.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.Common.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.GridEX.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.GridEX.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.Ribbon.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.Ribbon.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.Schedule.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.Schedule.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.TimeLine.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.TimeLine.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Janus.Windows.UI.v3">
+      <HintPath>..\..\..\..\Janus DLL\V3\Janus.Windows.UI.v3.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTap, Version=9.28.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTAP.9.28.1\lib\netstandard2.0\OpenTap.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTap.Plugins.BasicSteps, Version=9.28.1.0, Culture=neutral, PublicKeyToken=null" />
+    <Reference Include="OpenTK, Version=3.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.3.1.0\lib\net20\OpenTK.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK.GLControl, Version=3.1.0.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTK.GLControl.3.1.0\lib\net20\OpenTK.GLControl.dll</HintPath>
+    </Reference>
+    <Reference Include="ScottPlot, Version=5.0.55.0, Culture=neutral, PublicKeyToken=86698dc10387c39e, processorArchitecture=MSIL">
+      <HintPath>..\packages\ScottPlot.5.0.55\lib\net462\ScottPlot.dll</HintPath>
+    </Reference>
+    <Reference Include="ScottPlot.WinForms, Version=5.0.55.0, Culture=neutral, PublicKeyToken=86698dc10387c39e, processorArchitecture=MSIL">
+      <HintPath>..\packages\ScottPlot.WinForms.5.0.55\lib\net462\ScottPlot.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkiaSharp.2.88.9\lib\net462\SkiaSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.HarfBuzz, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkiaSharp.HarfBuzz.2.88.9\lib\net462\SkiaSharp.HarfBuzz.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.Views.Desktop.Common, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkiaSharp.Views.Desktop.Common.2.88.9\lib\net462\SkiaSharp.Views.Desktop.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="SkiaSharp.Views.WindowsForms, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>..\packages\SkiaSharp.Views.WindowsForms.2.88.9\lib\net462\SkiaSharp.Views.WindowsForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=9.0.0.4, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Collections.Immutable.9.0.4\lib\net462\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.8.0.1\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common, Version=4.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.4.7.3\lib\net461\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="vxlapi_NET">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Vector\bin\vxlapi_NET.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Dut\frmDutUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\Dut\frmDutUpdate.Designer.cs">
+      <DependentUpon>frmDutUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Dut\frmDutCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\Dut\frmDutCreate.Designer.cs">
+      <DependentUpon>frmDutCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Dut\usrDutList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\Dut\usrDutList.Designer.cs">
+      <DependentUpon>usrDutList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Instrument\frmInstrumentUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\Instrument\frmInstrumentUpdate.Designer.cs">
+      <DependentUpon>frmInstrumentUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Instrument\frmInstrumentCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\Instrument\frmInstrumentCreate.Designer.cs">
+      <DependentUpon>frmInstrumentCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Instrument\usrInstrumentList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\Instrument\usrInstrumentList.Designer.cs">
+      <DependentUpon>usrInstrumentList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Interface\frmInterfaceCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\Interface\frmInterfaceCreate.Designer.cs">
+      <DependentUpon>frmInterfaceCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\Interface\usrInterfaceList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\Interface\usrInterfaceList.Designer.cs">
+      <DependentUpon>usrInterfaceList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\AddDut\frmAddDut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\AddDut\frmAddDut.Designer.cs">
+      <DependentUpon>frmAddDut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrParaleloSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrParaleloSettingsStep.Designer.cs">
+      <DependentUpon>usrParaleloSettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrLoopSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrLoopSettingsStep.Designer.cs">
+      <DependentUpon>usrLoopSettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Shared\ExecutionResultListener.cs" />
+    <Compile Include="Shared\FileResultListener.cs" />
+    <Compile Include="Telas\frmVisualizacao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Telas\frmVisualizacao.Designer.cs">
+      <DependentUpon>frmVisualizacao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Telas\frmHistorico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Telas\frmHistorico.Designer.cs">
+      <DependentUpon>frmHistorico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Telas\usrPlanoTeste.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Telas\usrPlanoTeste.Designer.cs">
+      <DependentUpon>usrPlanoTeste.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Telas\frmCadastroInstrumento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Telas\frmCadastroInstrumento.Designer.cs">
+      <DependentUpon>frmCadastroInstrumento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\AddInstrument\frmAddInstrument.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\AddInstrument\frmAddInstrument.Designer.cs">
+      <DependentUpon>frmAddInstrument.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Execution\frmShowDialogExecutionStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Execution\frmShowDialogExecutionStep.Designer.cs">
+      <DependentUpon>frmShowDialogExecutionStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\frmTestPlanCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\frmTestPlanCreate.Designer.cs">
+      <DependentUpon>frmTestPlanCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrCommandSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrCommandSettingsStep.Designer.cs">
+      <DependentUpon>usrCommandSettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrIFSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrIFSettingsStep.Designer.cs">
+      <DependentUpon>usrIFSettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrDialogSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrDialogSettingsStep.Designer.cs">
+      <DependentUpon>usrDialogSettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrDelaySettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrDelaySettingsStep.Designer.cs">
+      <DependentUpon>usrDelaySettingsStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddDelayStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddDelayStep.Designer.cs">
+      <DependentUpon>frmTestPlanAddDelayStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddCommandStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddCommandStep.Designer.cs">
+      <DependentUpon>frmTestPlanAddCommandStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddIFStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddIFStep.Designer.cs">
+      <DependentUpon>frmTestPlanAddIFStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddDialogStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Steps\frmTestPlanAddDialogStep.Designer.cs">
+      <DependentUpon>frmTestPlanAddDialogStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\frmTestPlanExecutionAddStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\frmTestPlanExecutionAddStep.Designer.cs">
+      <DependentUpon>frmTestPlanExecutionAddStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pages\TestPlan\usrTestPlan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\usrTestPlan.Designer.cs">
+      <DependentUpon>usrTestPlan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Shared\Modules\modExtension.cs" />
+    <Compile Include="Shared\Modules\modFunction.cs" />
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Dut\frmDutUpdate.resx">
+      <DependentUpon>frmDutUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Dut\frmDutCreate.resx">
+      <DependentUpon>frmDutCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Dut\usrDutList.resx">
+      <DependentUpon>usrDutList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Instrument\frmInstrumentUpdate.resx">
+      <DependentUpon>frmInstrumentUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Instrument\frmInstrumentCreate.resx">
+      <DependentUpon>frmInstrumentCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Instrument\usrInstrumentList.resx">
+      <DependentUpon>usrInstrumentList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Interface\frmInterfaceCreate.resx">
+      <DependentUpon>frmInterfaceCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\Interface\usrInterfaceList.resx">
+      <DependentUpon>usrInterfaceList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\AddDut\frmAddDut.resx">
+      <DependentUpon>frmAddDut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrParaleloSettingsStep.resx">
+      <DependentUpon>usrParaleloSettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrLoopSettingsStep.resx">
+      <DependentUpon>usrLoopSettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Telas\frmVisualizacao.resx">
+      <DependentUpon>frmVisualizacao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Telas\frmHistorico.resx">
+      <DependentUpon>frmHistorico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Telas\usrPlanoTeste.resx">
+      <DependentUpon>usrPlanoTeste.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Telas\frmCadastroInstrumento.resx">
+      <DependentUpon>frmCadastroInstrumento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\AddInstrument\frmAddInstrument.resx">
+      <DependentUpon>frmAddInstrument.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Execution\frmShowDialogExecutionStep.resx">
+      <DependentUpon>frmShowDialogExecutionStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\frmTestPlanCreate.resx">
+      <DependentUpon>frmTestPlanCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrCommandSettingsStep.resx">
+      <DependentUpon>usrCommandSettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrIFSettingsStep.resx">
+      <DependentUpon>usrIFSettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrDialogSettingsStep.resx">
+      <DependentUpon>usrDialogSettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrDelaySettingsStep.resx">
+      <DependentUpon>usrDelaySettingsStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Steps\frmTestPlanAddDelayStep.resx">
+      <DependentUpon>frmTestPlanAddDelayStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Steps\frmTestPlanAddCommandStep.resx">
+      <DependentUpon>frmTestPlanAddCommandStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Steps\frmTestPlanAddIFStep.resx">
+      <DependentUpon>frmTestPlanAddIFStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Steps\frmTestPlanAddDialogStep.resx">
+      <DependentUpon>frmTestPlanAddDialogStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\frmTestPlanExecutionAddStep.resx">
+      <DependentUpon>frmTestPlanExecutionAddStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\usrTestPlan.resx">
+      <DependentUpon>usrTestPlan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="ManagementTestSystem.App_TemporaryKey.pfx" />
+    <None Include="OpenTK.dll.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="etsys-icone.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ManagementTestSystem.Domain\ManagementTestSystem.Domain.csproj">
+      <Project>{741126cd-013f-47c8-a1b6-97c0548ba889}</Project>
+      <Name>ManagementTestSystem.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ManagementTestSystem.Infra\ManagementTestSystem.Infra.csproj">
+      <Project>{3d621340-fa47-4727-8fca-1b060e956c24}</Project>
+      <Name>ManagementTestSystem.Infra</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ManagementTestSystem.NationalInstruments.Visa.Adapter\ManagementTestSystem.NationalInstruments.Visa.Adapter.csproj">
+      <Project>{dfcb222e-e2bb-496f-a564-b851963801db}</Project>
+      <Name>ManagementTestSystem.NationalInstruments.Visa.Adapter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ManagementTestSystem.Service\ManagementTestSystem.Service.csproj">
+      <Project>{5b4f6233-6891-4f50-b2d8-da5aed902a52}</Project>
+      <Name>ManagementTestSystem.Service</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8.1 %28x86 e x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\OpenTAP.9.28.1\build\OpenTap.props'))" />
+    <Error Condition="!Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\OpenTAP.9.28.1\build\OpenTap.targets'))" />
+    <Error Condition="!Exists('..\packages\HarfBuzzSharp.NativeAssets.macOS.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\HarfBuzzSharp.NativeAssets.macOS.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets'))" />
+    <Error Condition="!Exists('..\packages\HarfBuzzSharp.NativeAssets.Win32.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\HarfBuzzSharp.NativeAssets.Win32.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets'))" />
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.macOS.2.88.9\build\net462\SkiaSharp.NativeAssets.macOS.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.macOS.2.88.9\build\net462\SkiaSharp.NativeAssets.macOS.targets'))" />
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.Win32.2.88.9\build\net462\SkiaSharp.NativeAssets.Win32.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.Win32.2.88.9\build\net462\SkiaSharp.NativeAssets.Win32.targets'))" />
+    <Error Condition="!Exists('..\packages\HarfBuzzSharp.NativeAssets.Linux.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Linux.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\HarfBuzzSharp.NativeAssets.Linux.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Linux.targets'))" />
+    <Error Condition="!Exists('..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.9\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.9\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\OpenTAP.9.28.1\build\OpenTap.targets" Condition="Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.targets')" />
+  <Import Project="..\packages\HarfBuzzSharp.NativeAssets.macOS.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets" Condition="Exists('..\packages\HarfBuzzSharp.NativeAssets.macOS.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets')" />
+  <Import Project="..\packages\HarfBuzzSharp.NativeAssets.Win32.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets" Condition="Exists('..\packages\HarfBuzzSharp.NativeAssets.Win32.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets')" />
+  <Import Project="..\packages\SkiaSharp.NativeAssets.macOS.2.88.9\build\net462\SkiaSharp.NativeAssets.macOS.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.macOS.2.88.9\build\net462\SkiaSharp.NativeAssets.macOS.targets')" />
+  <Import Project="..\packages\SkiaSharp.NativeAssets.Win32.2.88.9\build\net462\SkiaSharp.NativeAssets.Win32.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.Win32.2.88.9\build\net462\SkiaSharp.NativeAssets.Win32.targets')" />
+  <Import Project="..\packages\HarfBuzzSharp.NativeAssets.Linux.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Linux.targets" Condition="Exists('..\packages\HarfBuzzSharp.NativeAssets.Linux.7.3.0.3\build\net462\HarfBuzzSharp.NativeAssets.Linux.targets')" />
+  <Import Project="..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.9\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets" Condition="Exists('..\packages\SkiaSharp.NativeAssets.Linux.NoDependencies.2.88.9\build\net462\SkiaSharp.NativeAssets.Linux.NoDependencies.targets')" />
+</Project>

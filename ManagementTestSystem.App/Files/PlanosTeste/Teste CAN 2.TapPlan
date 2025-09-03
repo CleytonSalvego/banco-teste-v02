@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="d935437d-904f-4591-9dfd-cdc949f7544c">
+      <StepName>Delay</StepName>
+      <StepOrder>1</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="d971cee3-5369-4b6c-9c52-7a1031a1f960">
+      <StepName>Led ON</StepName>
+      <StepOrder>2</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Led ON</CommandName>
+      <Name Metadata="Step Name">Led ON</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="256c99b6-c14d-4f2d-b63a-769183a29d81">
+      <StepName>Delay</StepName>
+      <StepOrder>3</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="a0363d9d-cf91-48c4-8666-bafc386057a0">
+      <StepName>Led OFF</StepName>
+      <StepOrder>4</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Led OFF</CommandName>
+      <Name Metadata="Step Name">Led OFF</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

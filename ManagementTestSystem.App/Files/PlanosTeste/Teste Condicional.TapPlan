@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="75a1cf5a-a537-4df1-bfa8-fcd7637c9e8f">
+      <StepName>Liga Primeiro Bit</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Primeiro Bit</CommandName>
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Primeiro Bit</Description>
+      <Name Metadata="Step Name">Liga Primeiro Bit</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="741c49da-476c-4e7c-a38b-a2b906b02d9a">
+      <StepName>Leitura Primeiro Bit</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Primeiro Bit</CommandName>
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>2</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Primeiro Bit</Description>
+      <Name Metadata="Step Name">Leitura Primeiro Bit</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.TestStepIFCustom" Id="f1f2ce62-ae0b-4b9a-890e-25e7dfa9bda1">
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Type>IF</Type>
+      <Description>Básicos\IF</Description>
+      <StepName>IF</StepName>
+      <StepOrder>3</StepOrder>
+      <EtapaComparada>741c49da-476c-4e7c-a38b-a2b906b02d9a</EtapaComparada>
+      <OrdemEtapaComparada type="System.Int32">2</OrdemEtapaComparada>
+      <ValorEsperado>1</ValorEsperado>
+      <Operacao type="ManagementTestSystem.Domain.Enums.OperacaoCondicional">Igual</Operacao>
+      <ComparacaoVerdadeira type="System.Int32">1</ComparacaoVerdadeira>
+      <ComparacaoFalsa type="System.Int32">2</ComparacaoFalsa>
+      <Resultado></Resultado>
+      <InputVerdict>
+        <PropertyName />
+        <Step />
+      </InputVerdict>
+      <TargetVerdict>NotSet</TargetVerdict>
+      <Action>RunChildren</Action>
+      <Name Metadata="Step Name">IF</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="0703362e-f07a-4d1a-8a5d-7e870dab7d66">
+      <StepName>Leitura Bit3</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit3</CommandName>
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>4</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Bit3</Description>
+      <Name Metadata="Step Name">Leitura Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.TestStepIFCustom" Id="70d18e42-1df3-4da7-bef0-c7db0e7216b1">
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Type>IF</Type>
+      <Description>Básicos\IF</Description>
+      <StepName>IF</StepName>
+      <StepOrder>5</StepOrder>
+      <EtapaComparada>0703362e-f07a-4d1a-8a5d-7e870dab7d66</EtapaComparada>
+      <OrdemEtapaComparada type="System.Int32">4</OrdemEtapaComparada>
+      <ValorEsperado>1</ValorEsperado>
+      <Operacao type="ManagementTestSystem.Domain.Enums.OperacaoCondicional">Igual</Operacao>
+      <ComparacaoVerdadeira type="System.Int32">1</ComparacaoVerdadeira>
+      <ComparacaoFalsa type="System.Int32">2</ComparacaoFalsa>
+      <Resultado></Resultado>
+      <InputVerdict>
+        <PropertyName />
+        <Step />
+      </InputVerdict>
+      <TargetVerdict>NotSet</TargetVerdict>
+      <Action>RunChildren</Action>
+      <Name Metadata="Step Name">IF</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="dfafc4a9-7eab-4bc1-9fa6-5d7b4a8656fd">
+      <StepName>Delay</StepName>
+      <DelaySecs>-1</DelaySecs>
+      <PlanTestName>Teste Condicional</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>6</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="ce8ecf92-7172-44f9-9908-4030fed48519">
+      <StepName>Info</StepName>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>Fonte</CustomName>
+        <Description>1234</Description>
+        <Identifier>1234</Identifier>
+        <SerialNumber>1234</SerialNumber>
+        <IpAdress>123</IpAdress>
+        <DeviceName>TCPIP0::192.168.100.102::inst0::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <Name>Fonte</Name>
+      </Instrument>
+      <CommandName>Info</CommandName>
+      <PlanTestName>Teste Fonte 99</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>Fonte\Info</Description>
+      <Name Metadata="Step Name">Info</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

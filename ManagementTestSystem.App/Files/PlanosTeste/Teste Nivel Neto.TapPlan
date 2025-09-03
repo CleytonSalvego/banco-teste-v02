@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.ParallelStepCustom" Id="75fad4f7-5e0a-42c9-8bdc-9607f7765d96">
+      <PlanTestName>Teste Nivel Neto</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <OrderParent type="System.Decimal">0</OrderParent>
+      <Type>Paralelo</Type>
+      <Description>Básicos\Paralelo</Description>
+      <Variavel />
+      <StepName>Paralelo</StepName>
+      <Name Metadata="Step Name">Paralelo</Name>
+      <ChildTestSteps>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="a6a44a8f-0d87-4f5e-b2ce-98131bd2038f">
+          <PlanTestName>Teste Nivel Neto</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>1.1</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Loop</Type>
+          <Description>Básicos\Loop</Description>
+          <Variavel />
+          <StepName>Loop 1</StepName>
+          <Action>Fixed_Count</Action>
+          <TargetStep />
+          <TargetVerdict>Fail</TargetVerdict>
+          <Count>10</Count>
+          <Retry>false</Retry>
+          <ClearVerdict>false</ClearVerdict>
+          <MaxCount>
+            <Value>3</Value>
+            <IsEnabled>false</IsEnabled>
+          </MaxCount>
+          <Name Metadata="Step Name">Loop</Name>
+          <ChildTestSteps>
+            <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="c6c6fc49-d495-4ff1-8269-551e6754aa40">
+              <StepName>Corrente</StepName>
+              <Instrument>
+                <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+                <CustomName>CARGA_1</CustomName>
+                <Description>RIGOL TECHNOLOGIES</Description>
+                <Identifier>DL3031</Identifier>
+                <SerialNumber>DL3C270600026</SerialNumber>
+                <IpAdress>00.01.05.00.01</IpAdress>
+                <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+                <Protocol>1</Protocol>
+                <Name>CARGA_1</Name>
+              </Instrument>
+              <CommandName>Corrente</CommandName>
+              <PlanTestName>Teste Nivel Neto</PlanTestName>
+              <Resultado></Resultado>
+              <StepOrder>1.11</StepOrder>
+              <OrderParent type="System.Decimal">1.1</OrderParent>
+              <Type>Instrumento</Type>
+              <Description>CARGA_1\Corrente</Description>
+              <Variavel>C1</Variavel>
+              <Name Metadata="Step Name">Corrente</Name>
+              <ChildTestSteps />
+            </TestStep>
+          </ChildTestSteps>
+        </TestStep>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="95a65d39-baae-44f0-94ff-68de36bec289">
+          <PlanTestName>Teste Nivel Neto</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>1.2</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Loop</Type>
+          <Description>Básicos\Loop</Description>
+          <Variavel />
+          <StepName>Loop 2</StepName>
+          <Action>Fixed_Count</Action>
+          <TargetStep />
+          <TargetVerdict>Fail</TargetVerdict>
+          <Count>20</Count>
+          <Retry>false</Retry>
+          <ClearVerdict>false</ClearVerdict>
+          <MaxCount>
+            <Value>3</Value>
+            <IsEnabled>false</IsEnabled>
+          </MaxCount>
+          <Name Metadata="Step Name">Loop</Name>
+          <ChildTestSteps>
+            <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="045a66a0-4d1f-432a-9e6c-3fc13c37efb7">
+              <StepName>Tensão</StepName>
+              <Instrument>
+                <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+                <CustomName>CARGA_1</CustomName>
+                <Description>RIGOL TECHNOLOGIES</Description>
+                <Identifier>DL3031</Identifier>
+                <SerialNumber>DL3C270600026</SerialNumber>
+                <IpAdress>00.01.05.00.01</IpAdress>
+                <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+                <Protocol>1</Protocol>
+                <Name>CARGA_1</Name>
+              </Instrument>
+              <CommandName>Tensão</CommandName>
+              <PlanTestName>Teste Nivel Neto</PlanTestName>
+              <Resultado></Resultado>
+              <StepOrder>1.21</StepOrder>
+              <OrderParent type="System.Decimal">1.2</OrderParent>
+              <Type>Instrumento</Type>
+              <Description>CARGA_1\Tensão</Description>
+              <Variavel>T1</Variavel>
+              <Name Metadata="Step Name">Tensão</Name>
+              <ChildTestSteps />
+            </TestStep>
+            <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="a55b1dbd-303e-48d6-9d6f-89c004a0acd8">
+              <StepName>Corrente</StepName>
+              <Instrument>
+                <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+                <CustomName>CARGA_1</CustomName>
+                <Description>RIGOL TECHNOLOGIES</Description>
+                <Identifier>DL3031</Identifier>
+                <SerialNumber>DL3C270600026</SerialNumber>
+                <IpAdress>00.01.05.00.01</IpAdress>
+                <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+                <Protocol>1</Protocol>
+                <Name>CARGA_1</Name>
+              </Instrument>
+              <CommandName>Corrente</CommandName>
+              <PlanTestName>Teste Nivel Neto</PlanTestName>
+              <Resultado></Resultado>
+              <StepOrder>1.22</StepOrder>
+              <OrderParent type="System.Decimal">1.2</OrderParent>
+              <Type>Instrumento</Type>
+              <Description>CARGA_1\Corrente</Description>
+              <Variavel>Teste</Variavel>
+              <Name Metadata="Step Name">Corrente</Name>
+              <ChildTestSteps />
+            </TestStep>
+          </ChildTestSteps>
+        </TestStep>
+      </ChildTestSteps>
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

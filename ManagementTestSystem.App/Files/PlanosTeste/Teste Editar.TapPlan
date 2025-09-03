@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="87184884-ba51-4aaa-8416-a1e451cfe062">
+      <StepName>Etapa 1</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Desliga Bit1</CommandName>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Etapa 1</Description>
+      <Variavel>Etapa 1</Variavel>
+      <Name Metadata="Step Name">Desliga Bit1</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="c8677802-bcfe-49f4-99b3-5765f579a6d5">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>2</StepOrder>
+      <OrderParent />
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="8ac1be3c-479f-4976-916a-dc83a9f40fbb">
+      <StepName>Etapa 3</StepName>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>CARGA_1</CustomName>
+        <Description>RIGOL TECHNOLOGIES</Description>
+        <Identifier>DL3031</Identifier>
+        <SerialNumber>DL3C270600026</SerialNumber>
+        <IpAdress>00.01.05.00.01</IpAdress>
+        <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <Name>CARGA_1</Name>
+      </Instrument>
+      <CommandName>Tensão</CommandName>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>3</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CARGA_1\Etapa 3</Description>
+      <Variavel>Etapa 3</Variavel>
+      <Name Metadata="Step Name">Tensão</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="fa56a836-334c-43ff-aed8-230618ea566d">
+      <StepName>Etapa 4</StepName>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>CARGA_1</CustomName>
+        <Description>RIGOL TECHNOLOGIES</Description>
+        <Identifier>DL3031</Identifier>
+        <SerialNumber>DL3C270600026</SerialNumber>
+        <IpAdress>00.01.05.00.01</IpAdress>
+        <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <Name>CARGA_1</Name>
+      </Instrument>
+      <CommandName>Corrente</CommandName>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>4</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CARGA_1\Etapa 4</Description>
+      <Variavel>Etapa 4</Variavel>
+      <Name Metadata="Step Name">Corrente</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="1fdf0b6e-1eae-48f7-8e52-8217b02e7326">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>5</StepOrder>
+      <OrderParent />
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Variavel />
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="bdc04ae2-d699-4fe0-b603-bfc68d0eaacf">
+      <StepName>Desliga Todos Leds</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Desliga Todos Leds</CommandName>
+      <PlanTestName>Teste Editar</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>6</StepOrder>
+      <OrderParent />
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Desliga Todos Leds</Description>
+      <Variavel></Variavel>
+      <Name Metadata="Step Name">Desliga Todos Leds</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

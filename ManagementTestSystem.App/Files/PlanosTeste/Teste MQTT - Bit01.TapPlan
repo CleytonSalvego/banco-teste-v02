@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="79e3815d-3258-45ab-a8f8-14fe0452eaff">
+      <StepName>Desliga Todos Leds</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Desliga Todos Leds</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Desliga Todos Leds</Description>
+      <Name Metadata="Step Name">Desliga Todos Leds</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="54f412cd-c5f4-4d14-a49b-ad699438ce88">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>2</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="9f7922e3-c28e-4e71-928e-db70739c8f36">
+      <StepName>Leitura Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>3</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Bit 01</Description>
+      <Name Metadata="Step Name">Leitura Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="1f22dc1b-bc71-4c12-9fd8-bb80f18a76c5">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>4</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="cb88286a-18ec-43e9-9e2c-942ddf41e060">
+      <StepName>Liga Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>5</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit 01</Description>
+      <Name Metadata="Step Name">Liga Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="245bd40d-7b20-4ef1-8d98-8b0a4f2bb33a">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>6</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="60e6ba49-eb49-41a0-a9b6-8b415881d646">
+      <StepName>Leitura Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>7</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Bit 01</Description>
+      <Name Metadata="Step Name">Leitura Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="1781aa96-357b-4ff2-a696-49c836754219">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>8</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="e5b30f15-f688-4427-b700-629d6bf4a752">
+      <StepName>Desliga Todos Leds</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Desliga Todos Leds</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>9</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Desliga Todos Leds</Description>
+      <Name Metadata="Step Name">Desliga Todos Leds</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="5458f62b-a071-4b03-a64a-0d18b1a36921">
+      <StepName>Leitura Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>10</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Bit 01</Description>
+      <Name Metadata="Step Name">Leitura Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="87be60c8-afc2-4d49-9c81-967d00c2a631">
+      <StepName>Liga Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>11</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit 01</Description>
+      <Name Metadata="Step Name">Liga Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="a5d05e49-51d3-42d9-b5a6-7df5000392b6">
+      <StepName>Leitura Bit 01</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit 01</CommandName>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>12</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Leitura Bit 01</Description>
+      <Name Metadata="Step Name">Leitura Bit 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="1853b163-7bdc-4760-87b8-59c5dc9b4f8d">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste MQTT - Bit01</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>13</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

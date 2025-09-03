@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\OpenTAP.9.28.1\build\OpenTap.props" Condition="Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.props')" />
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{741126CD-013F-47C8-A1B6-97C0548BA889}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ManagementTestSystem.Domain</RootNamespace>
+    <AssemblyName>ManagementTestSystem.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <LangVersion>9</LangVersion>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="MongoDB.Bson, Version=2.25.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MongoDB.Bson.2.25.0\lib\net472\MongoDB.Bson.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTap, Version=9.28.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenTAP.9.28.1\lib\netstandard2.0\OpenTap.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="vxlapi_NET">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Vector\bin\vxlapi_NET.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Entities\Base\DutBase.cs" />
+    <Compile Include="Entities\Base\InstrumentBase.cs" />
+    <Compile Include="Entities\Base\InstrumentCommandBase.cs" />
+    <Compile Include="Entities\Base\InterfaceBase.cs" />
+    <Compile Include="Entities\Base\TestPlanBase.cs" />
+    <Compile Include="Entities\Default\DutDefault.cs" />
+    <Compile Include="Entities\Default\InstrumentDefault.cs" />
+    <Compile Include="Entities\Default\InterfacesDefault.cs" />
+    <Compile Include="Entities\Entity.cs" />
+    <Compile Include="Enums\BasicFlowEnum.cs" />
+    <Compile Include="Enums\ConditionalComparator.cs" />
+    <Compile Include="Enums\ConditionalEqualsEnum.cs" />
+    <Compile Include="Enums\ConditionalTestPlanEnum.cs" />
+    <Compile Include="Enums\ConditionalTestPlanResponseEnum.cs" />
+    <Compile Include="Enums\ConditionalThenEnum.cs" />
+    <Compile Include="Enums\ConditionalTypeResponseEnum.cs" />
+    <Compile Include="Enums\IfNoCancellEnum.cs" />
+    <Compile Include="Enums\IfYesOkEnum.cs" />
+    <Compile Include="Enums\InputOutputEnum.cs" />
+    <Compile Include="Enums\InterfaceEnum.cs" />
+    <Compile Include="Enums\ModuleEnum.cs" />
+    <Compile Include="Enums\OperacaoCondicional.cs" />
+    <Compile Include="Enums\ProtocolEnum.cs" />
+    <Compile Include="Enums\SharedEnums.cs" />
+    <Compile Include="Enums\TipoComandoCAN.cs" />
+    <Compile Include="Interfaces\Adapters\IVisaManager.cs" />
+    <Compile Include="Interfaces\IGenericComboBox.cs" />
+    <Compile Include="Interfaces\IGenericInstrumentModelNodeList.cs" />
+    <Compile Include="Interfaces\IGenericNodeList.cs" />
+    <Compile Include="Interfaces\Repositories\IInterfaceRepository.cs" />
+    <Compile Include="Interfaces\Repositories\ITestPlanExecutionRepository.cs" />
+    <Compile Include="Interfaces\Repositories\ITestPlanRepository.cs" />
+    <Compile Include="Interfaces\Repositories\IInstrumentRepository.cs" />
+    <Compile Include="Interfaces\Repositories\IDutRepository.cs" />
+    <Compile Include="Interfaces\Services\IInterfaceService.cs" />
+    <Compile Include="Interfaces\Services\ITestPlanService.cs" />
+    <Compile Include="Interfaces\Services\IInstrumentService.cs" />
+    <Compile Include="Interfaces\Services\IDutService.cs" />
+    <Compile Include="Modelos\DynamicInstrument.cs" />
+    <Compile Include="Modelos\TestPlanDTO.cs" />
+    <Compile Include="Models\DUT\DutModel.cs" />
+    <Compile Include="Entities\TestPlanExecution.cs" />
+    <Compile Include="Models\Instrument\InstrumentModel.cs" />
+    <Compile Include="Entities\Base\TestPlanAddStepConditionalBase.cs" />
+    <Compile Include="Models\TestPlan\TestPlanAddStepGridModel.cs" />
+    <Compile Include="Models\TestPlan\TestPlanAddStepModel.cs" />
+    <Compile Include="Models\TestPlan\TestPlanAddStepSettingsConditionalIFModel.cs" />
+    <Compile Include="Models\TestPlan\TestPlanCreateSelectNode.cs" />
+    <Compile Include="Models\TestPlan\TestPlanInstrumentModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\OpenTAP.9.28.1\build\OpenTap.props'))" />
+    <Error Condition="!Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\OpenTAP.9.28.1\build\OpenTap.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\OpenTAP.9.28.1\build\OpenTap.targets" Condition="Exists('..\packages\OpenTAP.9.28.1\build\OpenTap.targets')" />
+</Project>

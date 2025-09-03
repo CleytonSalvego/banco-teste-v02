@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="31f6e1f8-0a25-4caf-8257-debbecff91dc">
+      <StepName>Delay</StepName>
+      <StepOrder>1</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="8088df0f-8658-4e10-bf93-b1860943953e">
+      <StepName>Liga Primeiro Bit</StepName>
+      <StepOrder>2</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Primeiro Bit</CommandName>
+      <Name Metadata="Step Name">Liga Primeiro Bit</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="f05e3f41-166b-4109-b23d-da755bebacde">
+      <StepName>Delay</StepName>
+      <StepOrder>3</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="af51e883-9976-4880-a22c-f2fff4e7f6c3">
+      <StepName>Leitura Primeiro Bit</StepName>
+      <StepOrder>4</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Primeiro Bit</CommandName>
+      <Name Metadata="Step Name">Leitura Primeiro Bit</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="94f5e9cc-5391-4105-a318-a7cf3a9d94a2">
+      <StepName>Delay</StepName>
+      <StepOrder>5</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="32ae1e33-a833-4fb1-bad6-6b3c709f7e12">
+      <StepName>Leitura AD0</StepName>
+      <StepOrder>6</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura AD0</CommandName>
+      <Name Metadata="Step Name">Leitura AD0</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="1b0a336d-6c80-4129-9e0e-fff8aab93eee">
+      <StepName>Delay</StepName>
+      <StepOrder>7</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="0298190b-d8ff-4f86-a54f-f7846ced941c">
+      <StepName>Liga Bit3</StepName>
+      <StepOrder>8</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit3</CommandName>
+      <Name Metadata="Step Name">Liga Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="6058bd00-0d3f-49a5-a67b-daffb3efd038">
+      <StepName>Delay</StepName>
+      <StepOrder>9</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="dd817363-adc5-497b-a04b-e657ca2a0359">
+      <StepName>Leitura Bit3</StepName>
+      <StepOrder>10</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura Bit3</CommandName>
+      <Name Metadata="Step Name">Leitura Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="23bffc06-9dda-4274-98cd-1d2d239d4834">
+      <StepName>Delay</StepName>
+      <StepOrder>11</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="76945e4b-d3e6-486c-9245-9bd7330af7d7">
+      <StepName>Leitura AD3</StepName>
+      <StepOrder>12</StepOrder>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Leitura AD3</CommandName>
+      <Name Metadata="Step Name">Leitura AD3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="ceabb9ff-5b94-47a8-b3f3-cb478c53fb3b">
+      <StepName>Delay</StepName>
+      <StepOrder>13</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

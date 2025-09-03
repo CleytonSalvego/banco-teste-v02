@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="703bbb3a-963f-45c1-955b-0da262585e5c">
+      <StepName />
+      <StepOrder>1</StepOrder>
+      <DelaySecs>2</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="72c82511-2ec5-49fd-8f19-9681e725c642">
+      <StepName />
+      <StepOrder>2</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="5e3710bb-956b-408f-8330-5f1156540f12">
+      <StepName />
+      <StepOrder>3</StepOrder>
+      <DelaySecs>3</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

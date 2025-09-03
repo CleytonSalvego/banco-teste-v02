@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="933b3b63-c120-4cb9-9d07-5736e99aacb7">
+      <StepName>Delay</StepName>
+      <StepOrder>1</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="10c6ebf9-ab93-40f5-a7bf-b3d6de9dd849">
+      <StepName>Delay</StepName>
+      <StepOrder>2</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicTestStep" Id="7310ad46-d142-4591-8070-511a6b4c446c">
+      <StepName>Info</StepName>
+      <StepOrder>3</StepOrder>
+      <Instrument>
+        <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+        <CustomName>Fonte</CustomName>
+        <Description>123</Description>
+        <Identifier>123</Identifier>
+        <SerialNumber>123</SerialNumber>
+        <IpAdress>123</IpAdress>
+        <DeviceName>TCPIP0::192.168.100.102::inst0::INSTR</DeviceName>
+        <Protocol>1</Protocol>
+        <CaracterFinal></CaracterFinal>
+        <Name>Fonte</Name>
+      </Instrument>
+      <CommandName>Info</CommandName>
+      <Name Metadata="Step Name">Info</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="4fcf245a-5e3e-485b-bbcb-e8037f0219fd">
+      <StepName>Delay</StepName>
+      <StepOrder>4</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

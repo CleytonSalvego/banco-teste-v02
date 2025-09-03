@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnStop.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        DAAACwwBP0AiyAAAALlJREFUaEPtzjEOAzEMBLH7s/+PXJXGnQcMnEIE1M7qecYYY4wfWmt9/uH2v47t
+        wVu3/3WMhSK2z0IR22ehiO2zUMT2WShi+ywUsX0Witg+C0Vsn4Uits9CEdtnoYjts1DE9lkoYvssFLF9
+        ForYPgtFbJ+FIrbPQhHbZ6GI7bNQxPZZKGL7LBSxfRaK2D4LRWyfhSK2z0IR22ehiO2zUMT2WShi+ywU
+        sf1v6Pbtfx3bg7du/2uMMcaQXl9vWB9Stn89AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <metadata name="toolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>306, 17</value>
+  </metadata>
+  <data name="btnExecute.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
+        DAAACwwBP0AiyAAAAlJJREFUaEPtmb1v00AYxl1QQeIrec+toAsLCyzAAFu3TgjxFyD1X2DqbCT8vg0f
+        S8eOMHpCpfK9bofSLggJsXVoWRjoABIDCAlEP1ydcxcl14BIseOc5Z8UKY6fS/LI9/Hce55XU1NT0w3I
+        cM6LglP2584hmFJg3IIkvGPfcwplxLyAcVWstK7ZGifoMvG9/R5/ARNeTJ6etbUjjTEyIcMpIXFRMO1n
+        xiTuCA5nvTQds9uMJMaIufZXwlvA9KbT5SSuN3n+Rm+rEcQ2khEEJ9TTAImf9f19YHxxLsbJHt0o0deI
+        prEWNIFxQUjabT8d+iokPvCi6KStLZ2/GTH4jFdBYtLpbozvIW5N27pS+RcjhmYS3hNMH7vGzytYbV22
+        daUwiBHF1FJwBiQ+BEk/VTuQ+ENde/HCaVs7VAY1YrgQP7oiGCPTHiR+ABnetXVD47hGDH6MM8C02TFU
+        Vjr4XyMZ7xbH1WwGTN/02PmtZjv/5ePztrQwcjGiUelArTdC4oHubsNLB3kaMfgx3QZJb813Z+kgxuu2
+        LleKMJKh04Fg+qJ/o50Olp5N2NJcKMyIprE8D1k6YNxrP52C0kHRRgyNJLwpmDY63S3vdDAsIxlpOtZk
+        ug9Mn/TYOQBJzyeXn1yypQNTGxkQ57uW+4O9CtPvkQWR6bVTC6L7EaUKobFfjFdbY1tXOMc1cnRjRdtO
+        bawqsdXtKT5kAxojp4oPzpeD3C/Q/alkWtSqnAe2kb5F7KJX5Twwf7gyxwqVOejRZsopruWBNuD+YWhl
+        jqdramrc5hCKqmxTUEMvQQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <metadata name="contextMenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="grdList_DesignTimeLayout_Reference_0.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAAbJJREFUOE+FU1tuwjAQjPPiTYTjKI4UB4MTwQ/iHAiUVir0FlXbv0KvRO9YjclG
+        UVHblYIVM7uZnZ11fN93KAaDgT1932fz+XybJEkdx3GtlNq6rsvwX6/Xa/GMMQu2L8Ph0FmtVqFS6n0y
+        mXwVRXEuiuKotcZzjqIId6/r9ToYj8c2JwiCW6UwDB3OeWyMuXLOd90vua7bMhNC7Kuq+hJCxP1+/5YM
+        BsaYsEleErXRaHQDNOwoOOcGWGNMYNkDvFgs3rIs21E7YCSEsKfnec5sNrMnAqeU8qC1frUaMMbYdDq9
+        0hcICOoo0BUZdxTQxPM85iRJss2y7APVAI6i6KZu0x4VbJLaonmeX6SUG1B9XC6XT1Qd4qHn7rigNkRD
+        MhUuy/KUpumDg5+yLI/d/gFuR/R7gec0TWsIss3z/IxLAECTAvT/aOHTtgAhIAiBukIB+K+IEAwjkVLu
+        u6Oi0f0yxlpr/dJaGaZojGToC13z/GkkBASCPauqugohDriDfUH5h5XrOyuT2lgQLAoWBv1prS9a61Pz
+        XJplerlbJjINgsaE1VVKbbDKzTpvaJ0Jg0DuN1EwPEOEKznDAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="grdList_DesignTimeLayout_Reference_1.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAAtJJREFUOE9Fk11P0mEYxi8QeUmxTFNs2ay19ba1Nj2xzFQQRUVQeP4gSAqIIL5L
+        B3XSF2n2Af6fIOugmc0OsHKzszQ1tbWJ02lZtuhu9yOug3u7dl+/69lzPy+A2QDoAAOAYr0WGi1gBHBD
+        A1zHcbHmHntn8jXQA0AegCLuFmhgNmpxEcAVAJcBVAN4nhycTKcm1fTkhMq6JucxUwmg0KABCrWATgNU
+        AXifSNV8DY0effH207rbR1uuLsooPsp4BG25u2nD7acNEaat3pGjd/Gpas5wFmVm4BKA2Q6v4aA74jpy
+        KIJCMZFtsAny+wQpivjb2CzowaD43eYT+11h16u2bgMvUH46t4oFQAuAtUisdlt4xfdWuyBXh6D7dwXV
+        35H6h6NFZBQhVsMDtXYcZ+QOjHqgHMBtAMsPU+pKj5e2O1uInK1E7c1EDpvUO24HfQ4I+pSaUpktA2Di
+        kzfkG1GUO+25xKiaFoL2wiE66GzLUrSXKByUej/aRwuKQq/jI+o1vgC5wClADwNKoMNVAG8nHquriTHa
+        8HheUCho2bU3Lu7ZGhYpFLBsepSXa0PjND/+SGX2LPJlFhW6EligxU1eIDalbscmaPle0yFFBqzU3lYq
+        KxK1LtfZDtljhlkLdDILM7RyHp7rTX9CzfTF6ZfLS+QR84slxRou1txjj5mTM+AsSs15qDRBjjCXiKrf
+        /D7KOp0rJLpK/9RWW7lYc489ZpjlDGflMy7IvbAPY3F1VwjK2ls/kssxTP7OQ1kuxzD32GOGWc5wVn6C
+        EuPxCEvRiPrT6Sdy99Bhl5N2PC2yWHOPPWaY5Yz8QDrj/x3M9ASf7QeTRIEEbfp9tBYO0Hp/QGrusTfT
+        E5w+2YHWlLtPfpEVAJ4OJauWUk+mF0NJdVbpVdMDcXUhGpeae+wxwyxnzDzBOQAX8kzyu56HBrcA1AGw
+        ArDlqglAPSA9ZpjlDGf/ATe5RlH6HCZ5AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="grdList_DesignTimeLayout_Reference_2.Instance" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAAgJJREFUOE9tU0tu2zAQpf+yDYkUOUNSlOSfLpNskk278sJdBFk16B0SBDmWC+Qa
+        ddEGyTlUPMF0ISADEBgN572ZNxqK0WgkPrM0TdO6rr9ut9svRVEkk8mkiw8GAzEcDju/hx2PxyJJEoFE
+        HCnlbVVVLTO3eZ5fxeTZbCam0+l/IAwBrTU7516J6F4pJay1z+v1uiUinMc0TdHVnfceORw76my5XIqi
+        KH6uVqu2LMvWOfdRFEUbv+u6br33byGEtmkaxI7opNeBMeab9x7g7sAHADLQCfxISkQHzOJi0J7nuWDm
+        dwBRFQDn3MlaewIJwCAOIfyFRMykI5FSpkR0471/QRKS0TIzf4e0+XwO4gcQx3tr7ROGTESpCCHsEcRB
+        1XPlXwBGA5Ex5gQSkCMH/maz2YuqqvZRexwYWoesaIvFQhDRhQCdwG+aZo+LpTHmmpmfwRwnr7V+ABDT
+        JqIfAEUJzPyolLq21i67YaCalHJgrf2IMlCBmU9E9DvKO8/hj5Syw102EVuolLqHjFgJgPg38BujDwla
+        67veb0Sr2EJcnqu9AwA5UVYI4Q2x3W6HAq+9RcLEjTFsrT0aYw5aa6zyC8BYZWZ+yrJMZFl2cM4dsfbo
+        +mJ4XdhG7DcuwK6UuoUkPCZjzFXcfeT1wLCeHiE6ojzP06qquudclmXSa/lsGOI/npyneJFew2sAAAAA
+        SUVORK5CYII=
+</value>
+  </data>
+  <data name="grdList_DesignTimeLayout.LayoutString" xml:space="preserve">
+    <value>&lt;GridEXLayoutData&gt;&lt;RootTable&gt;&lt;DataMember&gt;TableMain&lt;/DataMember&gt;&lt;Columns Collection="true" ElementName="Column"&gt;&lt;Column0 ID="image"&gt;&lt;ColumnType&gt;Image&lt;/ColumnType&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Image Reference="GridEXLayoutData.RootTable.Columns.Column0.Image" /&gt;&lt;Key&gt;image&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;0&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;19&lt;/Width&gt;&lt;/Column0&gt;&lt;Column1 ID="delete"&gt;&lt;ColumnType&gt;Image&lt;/ColumnType&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Image Reference="GridEXLayoutData.RootTable.Columns.Column1.Image" /&gt;&lt;Key&gt;delete&lt;/Key&gt;&lt;Position&gt;1&lt;/Position&gt;&lt;Width&gt;13&lt;/Width&gt;&lt;/Column1&gt;&lt;Column2 ID="settings"&gt;&lt;ColumnType&gt;Image&lt;/ColumnType&gt;&lt;EditType&gt;NoEdit&lt;/EditType&gt;&lt;Image Reference="GridEXLayoutData.RootTable.Columns.Column2.Image" /&gt;&lt;Key&gt;settings&lt;/Key&gt;&lt;Position&gt;2&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;18&lt;/Width&gt;&lt;/Column2&gt;&lt;Column3 ID="IdInstrument"&gt;&lt;CharacterCasing&gt;Upper&lt;/CharacterCasing&gt;&lt;Caption&gt;Id Instrument&lt;/Caption&gt;&lt;Key&gt;IdInstrument&lt;/Key&gt;&lt;Position&gt;3&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;Width&gt;250&lt;/Width&gt;&lt;Tag&gt;S&lt;/Tag&gt;&lt;FilterRowComparison&gt;Contains&lt;/FilterRowComparison&gt;&lt;/Column3&gt;&lt;Column4 ID="IdInstrumentComand"&gt;&lt;Caption&gt;IdInstrumentComand&lt;/Caption&gt;&lt;Key&gt;IdInstrumentComand&lt;/Key&gt;&lt;Position&gt;4&lt;/Position&gt;&lt;Visible&gt;False&lt;/Visible&gt;&lt;/Column4&gt;&lt;Column5 ID="order"&gt;&lt;CharacterCasing&gt;Upper&lt;/CharacterCasing&gt;&lt;Caption&gt;Ordem&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Key&gt;order&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;5&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;48&lt;/Width&gt;&lt;Tag&gt;S&lt;/Tag&gt;&lt;FilterRowComparison&gt;Contains&lt;/FilterRowComparison&gt;&lt;/Column5&gt;&lt;Column6 ID="stepName"&gt;&lt;Caption&gt;Nome&lt;/Caption&gt;&lt;Key&gt;stepName&lt;/Key&gt;&lt;Position&gt;6&lt;/Position&gt;&lt;Width&gt;86&lt;/Width&gt;&lt;/Column6&gt;&lt;Column7 ID="type"&gt;&lt;CharacterCasing&gt;Upper&lt;/CharacterCasing&gt;&lt;Caption&gt;Tipo&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Key&gt;type&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;7&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;42&lt;/Width&gt;&lt;Tag&gt;S&lt;/Tag&gt;&lt;FilterRowComparison&gt;Contains&lt;/FilterRowComparison&gt;&lt;/Column7&gt;&lt;Column8 ID="name"&gt;&lt;Caption&gt;Nome&lt;/Caption&gt;&lt;Key&gt;name&lt;/Key&gt;&lt;Position&gt;8&lt;/Position&gt;&lt;Width&gt;88&lt;/Width&gt;&lt;/Column8&gt;&lt;Column9 ID="duration"&gt;&lt;Caption&gt;Duração&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Key&gt;duration&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;9&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;56&lt;/Width&gt;&lt;/Column9&gt;&lt;Column10 ID="description"&gt;&lt;CharacterCasing&gt;Upper&lt;/CharacterCasing&gt;&lt;Caption&gt;Descrição&lt;/Caption&gt;&lt;HeaderAlignment&gt;Near&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Near&lt;/HeaderLineAlignment&gt;&lt;Key&gt;description&lt;/Key&gt;&lt;LineAlignment&gt;Near&lt;/LineAlignment&gt;&lt;Position&gt;10&lt;/Position&gt;&lt;TextAlignment&gt;Near&lt;/TextAlignment&gt;&lt;Width&gt;175&lt;/Width&gt;&lt;Tag&gt;S&lt;/Tag&gt;&lt;FilterRowComparison&gt;Contains&lt;/FilterRowComparison&gt;&lt;/Column10&gt;&lt;Column11 ID="variavel"&gt;&lt;Caption&gt;Variável&lt;/Caption&gt;&lt;Key&gt;variavel&lt;/Key&gt;&lt;Position&gt;11&lt;/Position&gt;&lt;Width&gt;74&lt;/Width&gt;&lt;/Column11&gt;&lt;Column12 ID="status"&gt;&lt;Caption&gt;Status&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Key&gt;status&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;12&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;48&lt;/Width&gt;&lt;/Column12&gt;&lt;Column13 ID="result"&gt;&lt;Caption&gt;Resultado&lt;/Caption&gt;&lt;HeaderAlignment&gt;Center&lt;/HeaderAlignment&gt;&lt;HeaderLineAlignment&gt;Center&lt;/HeaderLineAlignment&gt;&lt;Key&gt;result&lt;/Key&gt;&lt;LineAlignment&gt;Center&lt;/LineAlignment&gt;&lt;Position&gt;13&lt;/Position&gt;&lt;TextAlignment&gt;Center&lt;/TextAlignment&gt;&lt;Width&gt;46&lt;/Width&gt;&lt;/Column13&gt;&lt;/Columns&gt;&lt;CellToolTip&gt;TruncatedText&lt;/CellToolTip&gt;&lt;ChildTables Collection="true" ElementName="Table"&gt;&lt;Table0 ID="TableChild"&gt;&lt;Key&gt;TableChild&lt;/Key&gt;&lt;GroupCondition /&gt;&lt;/Table0&gt;&lt;/ChildTables&gt;&lt;GroupCondition /&gt;&lt;RowHeaders&gt;False&lt;/RowHeaders&gt;&lt;RowHeaderContent&gt;RowPosition&lt;/RowHeaderContent&gt;&lt;RowHeaderWidth&gt;75&lt;/RowHeaderWidth&gt;&lt;RowHeight&gt;20&lt;/RowHeight&gt;&lt;/RootTable&gt;&lt;/GridEXLayoutData&gt;</value>
+  </data>
+  <metadata name="timerExecution.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>172, 17</value>
+  </metadata>
+</root>

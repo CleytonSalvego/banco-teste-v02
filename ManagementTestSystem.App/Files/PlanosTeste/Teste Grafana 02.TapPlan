@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="37b1b526-6f38-48ec-92d8-373b95c7c883">
+      <StepName>Liga Bit1</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit1</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit1</Description>
+      <Name Metadata="Step Name">Liga Bit1</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="f0445781-7847-4955-9e2c-816379b57eeb">
+      <StepName>Lê Bit1</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit1</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>2</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit1</Description>
+      <Name Metadata="Step Name">Lê Bit1</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="520111db-fe97-4b50-8d66-08fc5e69f44f">
+      <StepName>Liga Bit2</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit2</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>3</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit2</Description>
+      <Name Metadata="Step Name">Liga Bit2</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="a6871346-ea3b-4f74-a237-b6f17c1326d2">
+      <StepName>Lê Bit2</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit2</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>4</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit2</Description>
+      <Name Metadata="Step Name">Lê Bit2</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="3f93094b-f2b2-45a4-8fff-3570e097ce1d">
+      <StepName>Liga Bit3</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit3</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>5</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit3</Description>
+      <Name Metadata="Step Name">Liga Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="49608449-9aad-4034-8983-bcfccc103df2">
+      <StepName>Lê Bit3</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit3</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>6</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit3</Description>
+      <Name Metadata="Step Name">Lê Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="0df24614-b483-446d-9126-2b46564b3c80">
+      <StepName>Liga Bit4</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit4</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>7</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit4</Description>
+      <Name Metadata="Step Name">Liga Bit4</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="50367389-3595-4da2-a5bf-11a2413c0feb">
+      <StepName>Lê Bit4</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit4</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>8</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit4</Description>
+      <Name Metadata="Step Name">Lê Bit4</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="d477f33f-c35a-4be7-8183-e8678f665223">
+      <StepName>Liga Bit5</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit5</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>9</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit5</Description>
+      <Name Metadata="Step Name">Liga Bit5</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="6b09d157-0406-4ff2-b0f7-0522a786b2d2">
+      <StepName>Lê Bit5</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit5</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>10</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit5</Description>
+      <Name Metadata="Step Name">Lê Bit5</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="2049be4b-af7e-4b82-a9f4-104211c243ed">
+      <StepName>Liga Bit6</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit6</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>11</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit6</Description>
+      <Name Metadata="Step Name">Liga Bit6</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="aa9a5976-db8f-4585-a1cd-5fd850d72445">
+      <StepName>Lê Bit6</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit6</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>12</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit6</Description>
+      <Name Metadata="Step Name">Lê Bit6</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="65e2acad-2a19-4503-b823-5e70df872833">
+      <StepName>Liga Bit7</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit7</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>13</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit7</Description>
+      <Name Metadata="Step Name">Liga Bit7</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="d97f4897-27ec-4f6a-9871-dfe393db302f">
+      <StepName>Lê Bit7</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit7</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>14</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit7</Description>
+      <Name Metadata="Step Name">Lê Bit7</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="5df46b01-8359-458c-8cd5-c817842d363e">
+      <StepName>Liga Bit8</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Liga Bit8</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>15</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Liga Bit8</Description>
+      <Name Metadata="Step Name">Liga Bit8</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="133ffed6-deec-4d6a-b93c-f67341001d2c">
+      <StepName>Lê Bit8</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit8</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>16</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit8</Description>
+      <Name Metadata="Step Name">Lê Bit8</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="66aa2a61-0f54-4c41-a080-1fc4cf7081df">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>17</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="a333815c-31ca-4638-8138-48d29c4cdd84">
+      <StepName>Lê AD1</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD1</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>18</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD1</Description>
+      <Name Metadata="Step Name">Lê AD1</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="e4275a87-632e-4130-9b3d-7859bae55e2b">
+      <StepName>Lê AD2</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD2</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>19</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD2</Description>
+      <Name Metadata="Step Name">Lê AD2</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="4ccc0483-8a1e-4a53-858c-02aee32bf6f2">
+      <StepName>Lê AD3</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD3</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>20</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD3</Description>
+      <Name Metadata="Step Name">Lê AD3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="36b0e240-e5d3-44a1-9310-d4ea1a2d40c8">
+      <StepName>Lê AD4</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD4</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>21</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD4</Description>
+      <Name Metadata="Step Name">Lê AD4</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="b48b901f-1614-4462-84c8-dd151d62ce00">
+      <StepName>Lê AD5</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD5</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>22</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD5</Description>
+      <Name Metadata="Step Name">Lê AD5</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="00770992-6bff-4fbf-b145-dbf0bf98c063">
+      <StepName>Lê AD6</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD6</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>23</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD6</Description>
+      <Name Metadata="Step Name">Lê AD6</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="958176cd-d329-4dcd-b33d-fc141448a1a9">
+      <StepName>Lê AD7</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD7</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>24</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD7</Description>
+      <Name Metadata="Step Name">Lê AD7</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="0ca8c053-b222-4457-8b17-eeea0594c0c2">
+      <StepName>Lê AD8</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê AD8</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>25</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê AD8</Description>
+      <Name Metadata="Step Name">Lê AD8</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="fc91de18-8251-434d-b31b-06ba895e460d">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>26</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="61f0c215-5ceb-4e0f-b1d5-7b81f79f0397">
+      <StepName>Desliga Todos Leds</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Desliga Todos Leds</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>27</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Desliga Todos Leds</Description>
+      <Name Metadata="Step Name">Desliga Todos Leds</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="c0a4cae0-f156-485e-98e2-12227aab4966">
+      <StepName>Delay</StepName>
+      <DelaySecs>1</DelaySecs>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>28</StepOrder>
+      <Type>Delay</Type>
+      <Description>Básicos\Delay</Description>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="6c7fe777-249b-4e45-8297-7a6070498b48">
+      <StepName>Lê Bit1</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit1</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>29</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit1</Description>
+      <Name Metadata="Step Name">Lê Bit1</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="5351c432-20fe-4295-8085-6178d02f9fa3">
+      <StepName>Lê Bit2</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit2</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>30</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit2</Description>
+      <Name Metadata="Step Name">Lê Bit2</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="4ca07c34-de46-4c5f-86b6-2809f3f2c995">
+      <StepName>Lê Bit3</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit3</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>31</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit3</Description>
+      <Name Metadata="Step Name">Lê Bit3</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="64170ce2-fc02-4fd5-9840-a7c28916e2af">
+      <StepName>Lê Bit4</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit4</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>32</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit4</Description>
+      <Name Metadata="Step Name">Lê Bit4</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="bb9d5f29-8ba4-4e42-b00e-1f9434c13bad">
+      <StepName>Lê Bit5</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit5</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>33</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit5</Description>
+      <Name Metadata="Step Name">Lê Bit5</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="929c067d-2194-49e9-a23c-17a165c8c62d">
+      <StepName>Lê Bit6</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit6</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>34</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit6</Description>
+      <Name Metadata="Step Name">Lê Bit6</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="bfa174a4-5791-40ac-a7ae-3c64b2fbef83">
+      <StepName>Lê Bit7</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit7</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>35</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit7</Description>
+      <Name Metadata="Step Name">Lê Bit7</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicCanFDTestStep" Id="222cd49b-d489-407b-9e83-db984ec932d7">
+      <StepName>Lê Bit8</StepName>
+      <Instrument>
+        <Id>d7f6f38c-13e8-4e84-bd20-752097176b4d</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>CAN FD</Description>
+        <Identifier>0x80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Lê Bit8</CommandName>
+      <PlanTestName>Teste Grafana 02</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>36</StepOrder>
+      <Type>Instrumento</Type>
+      <Description>CAN FD\Lê Bit8</Description>
+      <Name Metadata="Step Name">Lê Bit8</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.ParallelStepCustom" Id="d5809f0f-e9f3-4f46-82e2-abdad3cddb34">
+      <PlanTestName>Teste Editar Paralelo</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <OrderParent type="System.Decimal">0</OrderParent>
+      <Type>Paralelo</Type>
+      <Description>Básicos\Paralelo</Description>
+      <Variavel />
+      <StepName>Paralelo</StepName>
+      <Name Metadata="Step Name">Paralelo</Name>
+      <ChildTestSteps>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="c2dd8822-fc25-4ff3-942a-db3e506d350e">
+          <PlanTestName>Teste Editar Paralelo</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>2</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Loop</Type>
+          <Description>Básicos\Loop</Description>
+          <Variavel />
+          <StepName>Loop 1</StepName>
+          <Action>Fixed_Count</Action>
+          <TargetStep />
+          <TargetVerdict>Fail</TargetVerdict>
+          <Count>4294967295</Count>
+          <Retry>false</Retry>
+          <ClearVerdict>false</ClearVerdict>
+          <MaxCount>
+            <Value>3</Value>
+            <IsEnabled>false</IsEnabled>
+          </MaxCount>
+          <Name Metadata="Step Name">Loop</Name>
+          <ChildTestSteps />
+        </TestStep>
+      </ChildTestSteps>
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

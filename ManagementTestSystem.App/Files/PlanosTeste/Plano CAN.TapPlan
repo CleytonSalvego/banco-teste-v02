@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="064c963a-075d-495b-bb92-3829cb29c2ca">
+      <StepName>LED ON</StepName>
+      <StepOrder>1</StepOrder>
+      <Instrument>
+        <Id>8d8028af-f596-456b-97b6-8985c046f6ec</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>COMUNICAÇÃO CAN</Description>
+        <Identifier>0X80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <CaracterFinal />
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>LED ON</CommandName>
+      <Name Metadata="Step Name">LED ON</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

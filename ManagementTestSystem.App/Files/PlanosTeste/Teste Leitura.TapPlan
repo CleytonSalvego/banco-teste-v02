@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="815a1705-751b-43d7-bea2-744218fd68d2">
+      <StepName>Delay</StepName>
+      <StepOrder>1</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="b0ee1403-30ba-4f4e-a110-f18eefc47b3c">
+      <StepName>Led 01</StepName>
+      <StepOrder>2</StepOrder>
+      <Instrument>
+        <Id>8d8028af-f596-456b-97b6-8985c046f6ec</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>COMUNICAÇÃO CAN</Description>
+        <Identifier>0X80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <CaracterFinal />
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Led 01</CommandName>
+      <Name Metadata="Step Name">Led 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="467f6238-fab5-4958-9bcc-9c2a5fb128ac">
+      <StepName>Delay</StepName>
+      <StepOrder>3</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="6967a12d-51e7-4644-829a-f31df2cf8066">
+      <StepName>Ler byte 01</StepName>
+      <StepOrder>4</StepOrder>
+      <Instrument>
+        <Id>8d8028af-f596-456b-97b6-8985c046f6ec</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>COMUNICAÇÃO CAN</Description>
+        <Identifier>0X80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <CaracterFinal />
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Ler byte 01</CommandName>
+      <Name Metadata="Step Name">Ler byte 01</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.DelayStepCustom" Id="e81c6280-0166-44be-aa5b-6817b7509668">
+      <StepName>Delay</StepName>
+      <StepOrder>5</StepOrder>
+      <DelaySecs>1</DelaySecs>
+      <Name Metadata="Step Name">Delay</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ManagementTestSystem.Domain.Modelos.DynamicCanFDTestStep" Id="e70344e9-385d-43ac-890d-691928b7fba7">
+      <StepName>Ler byte 02</StepName>
+      <StepOrder>6</StepOrder>
+      <Instrument>
+        <Id>8d8028af-f596-456b-97b6-8985c046f6ec</Id>
+        <CustomName>CAN FD</CustomName>
+        <Description>COMUNICAÇÃO CAN</Description>
+        <Identifier>0X80</Identifier>
+        <SerialNumber></SerialNumber>
+        <IpAdress></IpAdress>
+        <DeviceName></DeviceName>
+        <Protocol>2</Protocol>
+        <CaracterFinal />
+        <Name>CAN FD</Name>
+      </Instrument>
+      <CommandName>Ler byte 02</CommandName>
+      <Name Metadata="Step Name">Ler byte 02</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>

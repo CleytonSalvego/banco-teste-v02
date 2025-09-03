@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenTAP" Version="9.28.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="OpenTap.Plugins.BasicSteps">
+      <HintPath>..\OpenTap.Plugins.BasicSteps.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

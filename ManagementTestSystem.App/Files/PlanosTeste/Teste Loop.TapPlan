@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="299b3385-f85e-4f06-ae6f-0d35b5ec6206">
+      <PlanTestName>Teste Loop</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <Type>Loop</Type>
+      <Description>Básicos\Loop</Description>
+      <Variavel />
+      <StepName>Loop</StepName>
+      <Action>Fixed_Count</Action>
+      <TargetStep />
+      <TargetVerdict>Fail</TargetVerdict>
+      <Count>4294967295</Count>
+      <Retry>false</Retry>
+      <ClearVerdict>false</ClearVerdict>
+      <MaxCount>
+        <Value>3</Value>
+        <IsEnabled>false</IsEnabled>
+      </MaxCount>
+      <Name Metadata="Step Name">Loop</Name>
+      <ChildTestSteps>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="d4ebdef4-7c00-4371-97f2-b929c5bdda26">
+          <StepName>Tensão</StepName>
+          <Instrument>
+            <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+            <CustomName>CARGA_1</CustomName>
+            <Description>RIGOL TECHNOLOGIES</Description>
+            <Identifier>DL3031</Identifier>
+            <SerialNumber>DL3C270600026</SerialNumber>
+            <IpAdress>00.01.05.00.01</IpAdress>
+            <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+            <Protocol>1</Protocol>
+            <Name>CARGA_1</Name>
+          </Instrument>
+          <CommandName>Tensão</CommandName>
+          <PlanTestName>Teste Loop</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>1.2</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Instrumento</Type>
+          <Description>CARGA_1\Tensão</Description>
+          <Variavel>Tensao</Variavel>
+          <Name Metadata="Step Name">Tensão</Name>
+          <ChildTestSteps />
+        </TestStep>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicTestStep" Id="6fd98772-3766-4b8b-b6ac-e9dc88256cea">
+          <StepName>Corrente</StepName>
+          <Instrument>
+            <Id>e7716924-f10f-433b-8b2c-f4100b486cbf</Id>
+            <CustomName>CARGA_1</CustomName>
+            <Description>RIGOL TECHNOLOGIES</Description>
+            <Identifier>DL3031</Identifier>
+            <SerialNumber>DL3C270600026</SerialNumber>
+            <IpAdress>00.01.05.00.01</IpAdress>
+            <DeviceName>USB0::0x1AB1::0x0E11::DL3C270600026::INSTR</DeviceName>
+            <Protocol>1</Protocol>
+            <Name>CARGA_1</Name>
+          </Instrument>
+          <CommandName>Corrente</CommandName>
+          <PlanTestName>Teste Loop</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>1.3</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Instrumento</Type>
+          <Description>CARGA_1\Corrente</Description>
+          <Variavel>Corrente</Variavel>
+          <Name Metadata="Step Name">Corrente</Name>
+          <ChildTestSteps />
+        </TestStep>
+      </ChildTestSteps>
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>
