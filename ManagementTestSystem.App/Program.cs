@@ -14,6 +14,8 @@ using ManagementTestSystem.Service.Instrument;
 using ManagementTestSystem.Service.Interface;
 using ManagementTestSystem.Service.PlanoTeste;
 using System;
+using System.Diagnostics;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace ManagementTestSystem.App
@@ -28,7 +30,7 @@ namespace ManagementTestSystem.App
         [STAThread]
         static void Main()
         {
-
+            FinalizarProcessoExistente("ManagementTestSystem.App");
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
@@ -64,6 +66,25 @@ namespace ManagementTestSystem.App
             TestPlantExecutionService.InitTestPlantExecutionService();
 
             return builder.Build();
+        }
+
+        private static void FinalizarProcessoExistente(string nomeProcesso)
+        {
+            var processos = Process.GetProcessesByName(nomeProcesso).OrderByDescending(x => x.StartTime);
+            var currentProcess = processos.FirstOrDefault();
+            foreach (var processo in processos.Where(x => x.Id != currentProcess.Id))
+            {
+                try
+                {
+                    Console.WriteLine($"Finalizando o processo: {processo.ProcessName}");
+                    processo.Kill();
+                    processo.WaitForExit();
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Erro ao finalizar processo: {ex.Message}");
+                }
+            }
         }
 
 
