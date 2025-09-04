@@ -1824,35 +1824,35 @@ namespace ManagementTestSystem.App.Pages.Telas
                     var orderParent = inputCombo.SelectedIndex == -1 ? -1 : (decimal)inputCombo.SelectedValue;
                     item.OrderParent = orderParent;
 
-                    if (item.IsUpdate)
-                    {
-                        if (item.OrderParent != -1)
-                            grdList.SetValue("OrderParent", item.OrderParent);
+                    //if (item.IsUpdate)
+                    //{
+                    //    if (item.OrderParent != -1)
+                    //        grdList.SetValue("OrderParent", item.OrderParent);
 
-                        //continue;
-                    }
+                    //    //continue;
+                    //}
 
-                    if (item.OrderParent != -1)
-                    {
-                        var listOrderParent = new List<decimal>();
-                        foreach (GridEXRow row in grdList.GetDataRows())
-                        {
-                            if ((decimal)row.Cells["Order"].Value == item.Order)
-                                continue;
+                    //if (item.OrderParent != -1)
+                    //{
+                    //    var listOrderParent = new List<decimal>();
+                    //    foreach (GridEXRow row in grdList.GetDataRows())
+                    //    {
+                    //        if ((decimal)row.Cells["Order"].Value == item.Order)
+                    //            continue;
 
-                            if (row.Cells["OrderParent"].Value != null && (decimal)row.Cells["OrderParent"].Value == item.OrderParent)
-                                listOrderParent.Add((decimal)row.Cells["Order"].Value);
-                        }
+                    //        if (row.Cells["OrderParent"].Value != null && (decimal)row.Cells["OrderParent"].Value == item.OrderParent)
+                    //            listOrderParent.Add((decimal)row.Cells["Order"].Value);
+                    //    }
 
-                        decimal childOrder = (decimal)(listOrderParent.Count == 0 ? item.OrderParent : listOrderParent.Max());
-                        childOrder += (decimal)0.1;
+                    //    decimal childOrder = (decimal)(listOrderParent.Count == 0 ? item.OrderParent : listOrderParent.Max());
+                    //    childOrder += (decimal)0.1;
 
-                        grdList.SetValue("OrderParent", item.OrderParent);
-                        grdList.SetValue("Order", childOrder);
-                        item.Order = childOrder;
-                        item.IsUpdate = true;
+                    //    grdList.SetValue("OrderParent", item.OrderParent);
+                    //    grdList.SetValue("Order", childOrder);
+                    //    item.Order = childOrder;
+                    //    item.IsUpdate = true;
 
-                    }
+                    //}
 
                     //grdList.Update();
                     //grdList.Refresh();
@@ -2024,32 +2024,32 @@ namespace ManagementTestSystem.App.Pages.Telas
                     var orderParent = inputCombo.SelectedIndex == -1 ? -1 : (decimal)inputCombo.SelectedValue;
                     item.OrderParent = orderParent;
 
-                    if (item.IsUpdate)
-                    {
-                        if (item.OrderParent != -1)
-                            grdList.SetValue("OrderParent", item.OrderParent);
+                    //if (item.IsUpdate)
+                    //{
+                    //    if (item.OrderParent != -1)
+                    //        grdList.SetValue("OrderParent", item.OrderParent);
 
-                        continue;
-                    }
+                    //    continue;
+                    //}
 
-                    if (item.OrderParent != -1)
-                    {
-                        var listOrderParent = new List<decimal>();
-                        foreach (GridEXRow row in grdList.GetDataRows())
-                        {
-                            if (row.Cells["OrderParent"].Value != null && (decimal)row.Cells["OrderParent"].Value == item.OrderParent)
-                                listOrderParent.Add((decimal)row.Cells["Order"].Value);
-                        }
+                    //if (item.OrderParent != -1)
+                    //{
+                    //    var listOrderParent = new List<decimal>();
+                    //    foreach (GridEXRow row in grdList.GetDataRows())
+                    //    {
+                    //        if (row.Cells["OrderParent"].Value != null && (decimal)row.Cells["OrderParent"].Value == item.OrderParent)
+                    //            listOrderParent.Add((decimal)row.Cells["Order"].Value);
+                    //    }
 
-                        decimal childOrder = (decimal)(listOrderParent.Count == 0 ? item.OrderParent : listOrderParent.Max());
-                        childOrder += (decimal)0.1;
+                    //    decimal childOrder = (decimal)(listOrderParent.Count == 0 ? item.OrderParent : listOrderParent.Max());
+                    //    childOrder += (decimal)0.1;
 
-                        grdList.SetValue("OrderParent", item.OrderParent);
-                        grdList.SetValue("Order", childOrder);
-                        item.Order = childOrder;
-                        item.IsUpdate = true;
+                    //    grdList.SetValue("OrderParent", item.OrderParent);
+                    //    grdList.SetValue("Order", childOrder);
+                    //    item.Order = childOrder;
+                    //    item.IsUpdate = true;
 
-                    }
+                    //}
                 }
 
             }
