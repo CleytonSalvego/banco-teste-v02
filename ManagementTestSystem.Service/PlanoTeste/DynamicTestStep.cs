@@ -36,39 +36,39 @@ namespace ManagementTestSystem.Service.PlanoTeste
                 Verdict = Verdict.Pass;
                 Resultado = returnCommandSend;
 
-                //Usado para Teste
-                Resultado = new Random().Next(0, 100).ToString();
-                PublishLog("Resultado", returnCommandSend);
+                ////Usado para Teste
+                //Resultado = new Random().Next(0, 100).ToString();
+                //PublishLog("Resultado", returnCommandSend);
 
-                //if (!string.IsNullOrEmpty(comando.Command))
-                //{
-                //    Log.Info($"Device Name: {Instrument.DeviceName}");
-                //    Log.Info($"Comando Enviado: {comando.Command}");
-
-
-                //    if(!_visaManager.IsOpenSession())
-                //        _visaManager.OpenSession(Instrument.DeviceName);
+                if (!string.IsNullOrEmpty(comando.Command))
+                {
+                    Log.Info($"Device Name: {Instrument.DeviceName}");
+                    Log.Info($"Comando Enviado: {comando.Command}");
 
 
-                //    //returnCommandSend = _visaManager.QueryCommand(Instrument.DeviceName, comando.Command);
-                //    //returnCommandSend = _visaManager.ObtemDados(Instrument.DeviceName, comando.Command);
-                //    returnCommandSend = _visaManager.ObtemDados(comando.Command);
-
-                //    Log.Info($"Resposta comando: {returnCommandSend}");
-                //    PublishLog("Resposta", returnCommandSend);
-                //    //_visaManager.Dispose();
+                    if (!_visaManager.IsOpenSession())
+                        _visaManager.OpenSession(Instrument.DeviceName);
 
 
-                //    Verdict = Verdict.Pass;
-                //    Resultado = returnCommandSend;
-                //    PublishLog("Resultado", returnCommandSend);
-                //}
-                //else
-                //{
-                //    Verdict = Verdict.Fail;
-                //    Resultado = "NOK";
-                //    PublishLog("Erro", "Comando não encontrado");
-                //}
+                    //returnCommandSend = _visaManager.QueryCommand(Instrument.DeviceName, comando.Command);
+                    //returnCommandSend = _visaManager.ObtemDados(Instrument.DeviceName, comando.Command);
+                    returnCommandSend = _visaManager.ObtemDados(comando.Command);
+
+                    Log.Info($"Resposta comando: {returnCommandSend}");
+                    PublishLog("Resposta", returnCommandSend);
+                    //_visaManager.Dispose();
+
+
+                    Verdict = Verdict.Pass;
+                    Resultado = returnCommandSend;
+                    PublishLog("Resultado", returnCommandSend);
+                }
+                else
+                {
+                    Verdict = Verdict.Fail;
+                    Resultado = "NOK";
+                    PublishLog("Erro", "Comando não encontrado");
+                }
             }
             catch (System.Exception ex)
             {
