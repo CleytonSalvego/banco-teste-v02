@@ -502,14 +502,14 @@ namespace ManagementTestSystem.App.Pages.Telas
                 //    Log(rc.Name);
                 //}
 
-                //for (int rowIndex = 0; rowIndex < e.ResultTable.Rows; rowIndex++)
-                //{
-                //    foreach (ResultColumn rc in e.ResultTable.Columns)
-                //    {
-                //        //Log($"Etapa {rc.Name} {e.ResultTable.Name}: {(string)rc.Data.GetValue(rowIndex)}");
-                //        Log($"Etapa {e.ResultTable.Name}: {(string)rc.Data.GetValue(rowIndex)}");
-                //    }
-                //}
+                for (int rowIndex = 0; rowIndex < e.ResultTable.Rows; rowIndex++)
+                {
+                    foreach (ResultColumn rc in e.ResultTable.Columns)
+                    {
+                        //Log($"Etapa {rc.Name} {e.ResultTable.Name}: {(string)rc.Data.GetValue(rowIndex)}");
+                        Log($"Etapa {e.ResultTable.Name}: {(string)rc.Data.GetValue(rowIndex)}");
+                    }
+                }
             });
         }
 
@@ -603,6 +603,28 @@ namespace ManagementTestSystem.App.Pages.Telas
 
             foreach (var item in stepsPai)
             {
+
+                if (item.Type.Contains("Python"))
+                {
+                    var testStep = new DynamicScriptPythonTestStep(executionListiner);
+                    testStep.PlanTestName = planoTesteBuilder.CustomName;
+                    testStep.Description = item.Description;
+                    testStep.Type = item.Type;
+                    testStep.Name = item.Name;
+                    testStep.StepOrder = item.Order;
+                    testStep.OrderParent = item.OrderParent;
+                    testStep.StepName = item.StepName;
+                    testStep.Resultado = "";
+                    testStep.Variavel = item.Variavel;
+                    testStep.LocalScript = item.LocalScript;
+                    testStep.ArgumentosScript = item.ArgumentosScript;
+                    testStep.Executavel = item.Executavel;
+                    testStep.DelaySecs = (int?)item.Delay;
+                    planoTesteBuilder.AddStep(testStep);
+                    item.TestStepId = testStep.Id;
+                    continue;
+                }
+
 
                 if (item.Type.Contains("Loop"))
                 {
@@ -789,6 +811,28 @@ namespace ManagementTestSystem.App.Pages.Telas
             foreach (var item in stepsFilho)
             {
                 Console.WriteLine(item);
+
+                if (item.Type.Contains("Python"))
+                {
+                    var testStep = new DynamicScriptPythonTestStep(executionListiner);
+                    testStep.PlanTestName = planoTesteBuilder.CustomName;
+                    testStep.Description = item.Description;
+                    testStep.Type = item.Type;
+                    testStep.Name = item.Name;
+                    testStep.StepOrder = item.Order;
+                    testStep.OrderParent = item.OrderParent;
+                    testStep.StepName = item.StepName;
+                    testStep.Resultado = "";
+                    testStep.Variavel = item.Variavel;
+                    testStep.LocalScript = item.LocalScript;
+                    testStep.ArgumentosScript = item.ArgumentosScript;
+                    testStep.Executavel = item.Executavel;
+                    testStep.DelaySecs = (int?)item.Delay;
+                    //planoTesteBuilder.AddStep(testStep);
+                    item.TestStepId = testStep.Id;
+                    list.Add(testStep);
+                    continue;
+                }
 
                 //ITestStep testStep = null;
                 //var instrumentStep = new DynamicTestStep(listiner);
@@ -1649,6 +1693,19 @@ namespace ManagementTestSystem.App.Pages.Telas
             //if (item.ConditionalsIF == null)
             //    item.ConditionalsIF = new List<TestPlanAddStepSettingsConditionalIFModel>();
 
+            if ((string)grdList.CurrentRow.Cells["Type"].Value == "Python")
+                modFunction.AddControl(panelSettingStep, new usrPythonSettingsStep(item.StepName,
+                                                                                  item.Description,
+                                                                                  item.Delay,
+                                                                                  Guid.Empty,  //item.CommandParent != null ? item.CommandParent.Id : Guid.Empty,
+                                                                                  grdList,
+                                                                                  item.Order,
+                                                                                  item.OrderParent ?? -1,
+                                                                                  item.LocalScript,
+                                                                                  item.ArgumentosScript,
+                                                                                  item.Executavel, 
+                                                                                  item.Variavel));
+
             if ((string)grdList.CurrentRow.Cells["Type"].Value == "Delay")
                 modFunction.AddControl(panelSettingStep, new usrDelaySettingsStep(item.StepName,
                                                                                   item.Description,
@@ -1746,6 +1803,8 @@ namespace ManagementTestSystem.App.Pages.Telas
             {
                 if (usrControl is not Control) continue;
 
+                if (usrControl.Name == "usrPythonSettingsStep") SaveStepSettingsPythonControl(rowIndex, usrControl);
+
                 if (usrControl.Name == "usrLoopSettingsStep") SaveStepSettingsLoopControl(rowIndex, usrControl);
 
                 if (usrControl.Name == "usrParaleloSettingsStep") SaveStepSettingsParaleloControl(rowIndex, usrControl);
@@ -1764,6 +1823,79 @@ namespace ManagementTestSystem.App.Pages.Telas
 
             panelSettingStep.Controls.Clear();
 
+        }
+
+        private void SaveStepSettingsPythonControl(int rowIndex, Control usrControl)
+        {
+            grdList.GetRow(rowIndex);
+           
+            var item = gridPlanoTeste.Where(x => (decimal)x.Order == (decimal)grdList.CurrentRow.Cells["Order"].Value).OrderBy(x => x.Order).FirstOrDefault();
+
+            if (item == null) return;
+
+            Control.ControlCollection controlItens = usrControl.Controls;
+
+            foreach (Control inputControls in controlItens)
+            {
+                var name = inputControls.Name;
+                var inputPrefix = inputControls.Name.Substring(0, 3);
+                if (inputPrefix == "lbl" || inputPrefix == "btn") continue;
+
+                if (name == "txtNome")
+                {
+                    item.StepName = inputControls.Text;
+                    grdList.SetValue("StepName", item.StepName);
+                }
+
+                if (name == "txtDescription")
+                {
+                    item.Description = inputControls.Text;
+                    grdList.SetValue("Description", item.Description);
+                }
+
+                if (name == "txtDelay")
+                {
+                    NumericEditBox inputTxt = (NumericEditBox)inputControls;
+                    item.Delay = (decimal)inputTxt.Value;
+                    grdList.SetValue("Delay", item.Delay);
+                }
+
+                if (name == "txtLocalScript")
+                {
+                    item.LocalScript = inputControls.Text;
+                    grdList.SetValue("LocalScript", item.LocalScript);
+                }
+
+                if (name == "txtArgumentoScript")
+                {
+                    item.ArgumentosScript = inputControls.Text;
+                    grdList.SetValue("ArgumentosScript", item.ArgumentosScript);
+                }
+
+                if (name == "txtExecutavel")
+                {
+                    item.Executavel = inputControls.Text;
+                    grdList.SetValue("Executavel", item.Executavel);
+                }
+
+                if (name == "txtVariavel")
+                {
+                    item.Variavel = inputControls.Text;
+                    grdList.SetValue("Variavel", item.Variavel);
+                }
+
+                if (name == "cboConditionalParent")
+                {
+                    UIComboBox inputCombo = (UIComboBox)inputControls;
+                    var orderParent = inputCombo.SelectedIndex == -1 ? -1 : (decimal)inputCombo.SelectedValue;
+                    item.OrderParent = orderParent;
+
+                    
+                }
+
+            }
+
+            FormatGrid();
         }
 
         private void SaveStepSettingsDelayControl(int rowIndex, Control usrControl)
@@ -2446,7 +2578,6 @@ namespace ManagementTestSystem.App.Pages.Telas
                             gridPlanoTeste = new List<TestPlanAddStepGridModel>();
                             dataGrid = new List<TestPlanAddStepGridModel>();
 
-
                             foreach (var item in testPlan.Steps)
                             {
                                 decimal? stepComparador = null;
@@ -2457,8 +2588,6 @@ namespace ManagementTestSystem.App.Pages.Telas
                                     if(step != null)
                                         stepComparador = step.StepOrder;
                                 }
-
-
 
                                 var inputGrid = new TestPlanAddStepGridModel
                                 {
@@ -2481,11 +2610,11 @@ namespace ManagementTestSystem.App.Pages.Telas
                                     ComparacaoVerdadeira = item.ComparacaoVerdadeira,
                                     ComparacaoFalsa = item.ComparacaoFalsa,
                                     Count = item.Count,
-                                    OrderParent = Convert.ToDecimal(item.OrderParent != null ? item.OrderParent.Value : null)
-                                    
+                                    OrderParent = Convert.ToDecimal(item.OrderParent != null ? item.OrderParent.Value : null),
+                                    LocalScript = item.LocalScript,
+                                    ArgumentosScript = item.ArgumentosScript,
+                                    Executavel = item.Executavel
                                 };
-
-                                
 
                                 gridPlanoTeste.Add(inputGrid);
                                 dataGrid.Add(inputGrid);
@@ -2546,7 +2675,10 @@ namespace ManagementTestSystem.App.Pages.Telas
                     ResultadoEsperado = child.ValorEsperado,
                     ComparacaoVerdadeira = child.ComparacaoVerdadeira,
                     ComparacaoFalsa = child.ComparacaoFalsa,
-                    Count = child.Count
+                    LocalScript = child.LocalScript,
+                    ArgumentosScript = child.ArgumentosScript,
+                    Count = child.Count,
+                    Executavel = child.Executavel
                 };
 
                 gridPlanoTeste.Add(inputGridChild);
@@ -2591,6 +2723,8 @@ namespace ManagementTestSystem.App.Pages.Telas
         {
             switch (tipo)
             {
+                case "ManagementTestSystem.Service.PlanoTeste.DynamicScriptPythonTestStep":
+                    return "Python";
                 case "ManagementTestSystem.Service.PlanoTeste.DelayStepCustom":
                     return "Delay";
                 case "ManagementTestSystem.Service.PlanoTeste.RepeatStepCustom":

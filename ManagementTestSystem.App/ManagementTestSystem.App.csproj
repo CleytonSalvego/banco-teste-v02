@@ -252,6 +252,12 @@
     <Compile Include="Pages\TestPlan\AddDut\frmAddDut.Designer.cs">
       <DependentUpon>frmAddDut.cs</DependentUpon>
     </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrPythonSettingsStep.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pages\TestPlan\Settings\usrPythonSettingsStep.Designer.cs">
+      <DependentUpon>usrPythonSettingsStep.cs</DependentUpon>
+    </Compile>
     <Compile Include="Pages\TestPlan\Settings\usrParaleloSettingsStep.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -401,6 +407,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Pages\TestPlan\AddDut\frmAddDut.resx">
       <DependentUpon>frmAddDut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\TestPlan\Settings\usrPythonSettingsStep.resx">
+      <DependentUpon>usrPythonSettingsStep.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Pages\TestPlan\Settings\usrParaleloSettingsStep.resx">
       <DependentUpon>usrParaleloSettingsStep.cs</DependentUpon>

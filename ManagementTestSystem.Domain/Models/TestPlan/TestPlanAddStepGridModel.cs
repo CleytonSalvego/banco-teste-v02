@@ -29,7 +29,9 @@ namespace ManagementTestSystem.Domain.Models.TestPlan
         public int? ComparacaoVerdadeira { get; set; }
         public int? ComparacaoFalsa { get; set; }
         public uint? Count { get; set; }
-
+        public string LocalScript { get; set; }
+        public string ArgumentosScript { get; set; }
+        public string Executavel { get; set; }
 
     }
     

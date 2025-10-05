@@ -154,6 +154,9 @@ namespace ManagementTestSystem.App.Shared.Modules
                 if (item.Key.Contains("ResultadoEsperado")) item.Visible = false;
                 if (item.Key.Contains("ComparacaoVerdadeira")) item.Visible = false;
                 if (item.Key.Contains("ComparacaoFalsa")) item.Visible = false;
+                if (item.Key.Contains("LocalScript")) item.Visible = false;
+                if (item.Key.Contains("ArgumentosScript")) item.Visible = false;
+                if (item.Key.Contains("Executavel")) item.Visible = false;
 
             }
 
@@ -275,6 +278,9 @@ namespace ManagementTestSystem.App.Shared.Modules
                         if (item.Key.Contains("ResultadoEsperado")) item.Visible = false;
                         if (item.Key.Contains("ComparacaoVerdadeira")) item.Visible = false;
                         if (item.Key.Contains("ComparacaoFalsa")) item.Visible = false;
+                        if (item.Key.Contains("LocalScript")) item.Visible = false;
+                        if (item.Key.Contains("ArgumentosScript")) item.Visible = false;
+                        if (item.Key.Contains("Executavel")) item.Visible = false;
                     }
 
                     //// Se houver mais níveis de hierarquia, pode repetir o processo:
@@ -392,6 +398,9 @@ namespace ManagementTestSystem.App.Shared.Modules
                             if (item.Key.Contains("ResultadoEsperado")) item.Visible = false;
                             if (item.Key.Contains("ComparacaoVerdadeira")) item.Visible = false;
                             if (item.Key.Contains("ComparacaoFalsa")) item.Visible = false;
+                            if (item.Key.Contains("LocalScript")) item.Visible = false;
+                            if (item.Key.Contains("ArgumentosScript")) item.Visible = false;
+                            if (item.Key.Contains("Executavel")) item.Visible = false;
                         }
                     }
                 }

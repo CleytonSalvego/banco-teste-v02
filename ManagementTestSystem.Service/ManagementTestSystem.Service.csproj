@@ -85,6 +85,7 @@
     <Compile Include="PlanoTeste\DelayStepCustom.cs" />
     <Compile Include="PlanoTeste\DialogStepCustom.cs" />
     <Compile Include="PlanoTeste\DynamicCanFDTestStep.cs" />
+    <Compile Include="PlanoTeste\DynamicScriptPythonTestStep.cs" />
     <Compile Include="PlanoTeste\DynamicTestStep.cs" />
     <Compile Include="PlanoTeste\IFStepCustom.cs" />
     <Compile Include="PlanoTeste\InstrumentFactory.cs" />

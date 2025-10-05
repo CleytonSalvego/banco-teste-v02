@@ -12,6 +12,8 @@ namespace ManagementTestSystem.Domain.Enums
         Loop = 3,
         [Description("Paralelo")]
         Paralelo = 4,
+        [Description("Python")]
+        Python = 5,
 
 
         //[Description("Dialog")]

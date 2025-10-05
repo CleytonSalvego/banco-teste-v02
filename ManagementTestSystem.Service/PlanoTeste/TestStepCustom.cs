@@ -14,6 +14,8 @@
 
         public string Variavel { get; set; }
 
+        public int? DelaySecs { get; set; }
+
         public override void Run()
         {
             

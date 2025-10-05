@@ -154,6 +154,10 @@ namespace ManagementTestSystem.Service.PlanoTeste
         public Instrument? Instrument { get; set; }
         public string CommandName { get; set; }
         public OrderParent OrderParent { get; set; }
+        public string LocalScript { get; set; }
+        public string ArgumentosScript { get; set; }
+        public string Executavel { get; set; }
+
     }
 
     public class MaxCount

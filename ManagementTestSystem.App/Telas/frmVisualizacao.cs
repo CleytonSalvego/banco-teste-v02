@@ -161,7 +161,7 @@ namespace ManagementTestSystem.App.Pages.Telas
         {
             FormsPlot1.Plot.Clear();
             _signal = FormsPlot1.Plot.Add.Signal(_ys, 1);
-            _signal.Label = "Tensão";
+            _signal.Label = "";
 
             FormsPlot1.Plot.Title("Monitoramento em Tempo Real");
             FormsPlot1.Plot.XLabel("Tempo");

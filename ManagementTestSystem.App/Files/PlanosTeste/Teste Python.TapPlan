@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ManagementTestSystem.Service.PlanoTeste.RepeatStepLoop" Id="3790661c-7b4b-4b0d-ba2f-9da60cea9187">
+      <PlanTestName>Teste Python</PlanTestName>
+      <Resultado></Resultado>
+      <StepOrder>1</StepOrder>
+      <OrderParent type="System.Decimal">-1</OrderParent>
+      <Type>Loop</Type>
+      <Description>Básicos\Loop</Description>
+      <Variavel />
+      <StepName>Loop</StepName>
+      <Action>Fixed_Count</Action>
+      <TargetStep />
+      <TargetVerdict>Fail</TargetVerdict>
+      <Count>4294967295</Count>
+      <Retry>false</Retry>
+      <ClearVerdict>false</ClearVerdict>
+      <MaxCount>
+        <Value>3</Value>
+        <IsEnabled>false</IsEnabled>
+      </MaxCount>
+      <Name Metadata="Step Name">Loop</Name>
+      <ChildTestSteps>
+        <TestStep type="ManagementTestSystem.Service.PlanoTeste.DynamicScriptPythonTestStep" Id="f0300d8d-67f8-45c3-87d6-4faf07986f41">
+          <StepName>Python</StepName>
+          <LocalScript>C:\Projetos\19-EntireSys\GerenciadorTestes\V04\Application\ManagementTestSystem.App\Files\Scripts\script-teste.py</LocalScript>
+          <ArgumentosScript></ArgumentosScript>
+          <Executavel>python3</Executavel>
+          <PlanTestName>Teste Python</PlanTestName>
+          <Resultado></Resultado>
+          <StepOrder>1.1</StepOrder>
+          <OrderParent type="System.Decimal">1</OrderParent>
+          <Type>Python</Type>
+          <Description>Básicos\Python</Description>
+          <Variavel>Teste</Variavel>
+          <DelaySecs type="System.Int32">2</DelaySecs>
+          <Name Metadata="Step Name">Python</Name>
+          <ChildTestSteps />
+        </TestStep>
+      </ChildTestSteps>
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.28.1+8b65d883" />
+  </Package.Dependencies>
+</TestPlan>
